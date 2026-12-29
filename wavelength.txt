@@ -1,0 +1,6 @@
+Red:620-750 nm
+Orange: 590-620 nm
+Yellow: 570-590 nm
+Green: 495-570 nm
+Blue:450-495 nm
+Indigo: 4225-450 nm
